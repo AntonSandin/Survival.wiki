@@ -1,0 +1,1 @@
+Spelet kan släppas på Steam med mera.
